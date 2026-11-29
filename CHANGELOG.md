@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.2] - 2026-11-29
+
 ### Fixed
 
 - On POSIX, `useDirectory()->setDir()` with a directory whose path contains a
